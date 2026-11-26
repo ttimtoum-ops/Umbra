@@ -1,4 +1,4 @@
-# UMBRA — Le Pacte des Abysses · v2.0.0
+# UMBRA — Le Pacte des Abysses · v2.0.1
 
 Version 2 introduit la progression permanente du Monarque, indépendante de la classe.
 
@@ -15,3 +15,7 @@ Les rangs sont achetés avec l'essence dans le Codex et sauvegardés.
 Décompresser l'archive et remplacer les fichiers du dépôt par les fichiers à la racine, puis commit sur main.
 
 Test réalisé : vérification de syntaxe JS et intégrité ZIP. Pas de test navigateur/Safari dans cette build.
+
+
+## Hotfix 2.0.1
+Explicit pointer-event handling was added for menu overlays and buttons to restore mouse/touch clicks.

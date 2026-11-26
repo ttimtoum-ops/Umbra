@@ -63,3 +63,9 @@
 
 /* v2.0 — Monarch progression */
 .monarch-section-title{color:#ffd66e!important;text-shadow:0 0 12px #a66aff55}.monarch-grid .monarch-card{background:linear-gradient(145deg,#211a2d,#11131c);border-color:color-mix(in srgb,var(--spec-color) 45%,transparent);box-shadow:inset 0 0 18px color-mix(in srgb,var(--spec-color) 7%,transparent)}.monarch-card .spec-name{text-shadow:0 0 12px color-mix(in srgb,var(--spec-color) 30%,transparent)}.monarch-card .upgrade-buy{border-color:color-mix(in srgb,var(--spec-color) 35%,transparent);background:color-mix(in srgb,var(--spec-color) 12%,#171b25);color:var(--spec-color)}
+
+/* v2.0.1 HOTFIX: restore reliable mouse/touch interactions */
+#hud > .overlay, #hud > .overlay *, #hud button, #hud [role="button"] { pointer-events: auto; }
+#mainMenu { z-index: 50; }
+#mainMenu .menu-card { pointer-events: auto; }
+#mainMenu button { pointer-events: auto; touch-action: manipulation; cursor: pointer; }

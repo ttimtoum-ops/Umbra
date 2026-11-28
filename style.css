@@ -69,3 +69,6 @@
 #mainMenu { z-index: 50; }
 #mainMenu .menu-card { pointer-events: auto; }
 #mainMenu button { pointer-events: auto; touch-action: manipulation; cursor: pointer; }
+
+/* v2.0.2 interaction hardening */
+.main-menu,.main-menu .menu-card,.main-menu button,.class-card{pointer-events:auto!important;position:relative;z-index:21!important}.main-menu button{touch-action:manipulation;cursor:pointer}button{touch-action:manipulation}
